@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "Spontan",
+    "slug": "spontan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "antynuda",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D0D0D"
+    },
+    "ios": {
+      "bundleIdentifier": "com.antynuda.app",
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.antynuda.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0D0D0D",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Spontan używa lokalizacji, aby pokazywać aktualną pogodę i proponować aktywności w Twoim otoczeniu."
+        }
+      ],
+      "expo-sharing",
+      [
+        "react-native-maps",
+        {
+          "googleMapsApiKey": "EXPO_PUBLIC_GOOGLE_MAPS_API_KEY"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Spontan potrzebuje dostępu do zdjęć aby dodać je do karty aktywności.",
+          "cameraPermission": "Spontan potrzebuje dostępu do aparatu aby zrobić zdjęcie do karty aktywności."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Spontan zapisze kartę aktywności w Twoich zdjęciach.",
+          "savePhotosPermission": "Spontan zapisze kartę aktywności w Twoich zdjęciach."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

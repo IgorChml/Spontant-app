@@ -1,0 +1,71 @@
+# ===========================
+# Spontan — .gitignore
+# Expo / React Native / EAS
+# ===========================
+
+# --- Klucze API i zmienne środowiskowe ---
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+
+# --- Zależności ---
+node_modules/
+.pnp
+.pnp.js
+
+# --- Expo ---
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# --- EAS / Native builds ---
+android/
+ios/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+google-services.json
+GoogleService-Info.plist
+
+# --- Metro bundler ---
+.metro-health-check*
+
+# --- TypeScript ---
+*.tsbuildinfo
+
+# --- Logi ---
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# --- System operacyjny ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+Desktop.ini
+
+# --- Edytory ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Testy ---
+coverage/
+
+# --- Misc ---
+*.log
+.cache/
+tmp/
+temp/
